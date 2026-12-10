@@ -38,3 +38,8 @@ Frontend Web Development
 
 ## Developed By
 Sanhitha Sreepuram
+
+
+## Website Screenshot
+
+![E-Commerce Homepage](homepage.png.png)
